@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        const theme = localStorage.getItem("theme");
+        if (theme === "dark") {
+            document.documentElement.classList.add("dark");
+        }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link rel="icon" href="/img/logo_light.svg" type="image/x-icon">
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+
+<body>
+
+    <!-- Header Include -->
+    <div id="site-header"></div>
+
+    <!-- Main Page Content -->
+    <main id="main-content">
+        <h1>About Me</h1>
+
+        <p>My name is Matthew Van Gorden</p>
+
+        <section class="about-section container">
+            <div class="about-block">
+                <img src="/img/about/bio/portrait.jpg" alt="Portrait" class="about-photo">
+                <p>
+                    I work as a software engineer for Lockheed Martin, and I am a graduate student at Boston University,
+                    pursuing a Master’s degree in Computer Information Systems with a focus in Computer Networks. CS601
+                    Web Application Development serves as the elective for my degree requirements.
+                </p>
+            </div>
+
+            <div class="about-block">
+                <img src="/img/about/bio/leahandi.jpg" alt="Portrait" class="about-photo">
+                <p>
+                    My wife and I live in northern Pennsylvania, right on the New York border. (Quite literally, the
+                    edge of our driveway touches New York state.) Leah and I wed on April 21, 2024, and we are currently
+                    expecting the birth of our first child in March 2026. We were delighted to learn we are having a
+                    girl, and we have named her Evangeline Joy.
+                </p>
+            </div>
+
+            <div class="about-block">
+                <img src="/img/about/bio/lm.jpg" alt="Portrait" class="about-photo">
+                <p>
+                    I have been working at Lockheed Martin since May of 2020, where I have worked diligently on various
+                    Airborne Electronic Warfare (AEW) programs. We maintain a software product line that involves
+                    detecting non-communication emitters (radars), involving several government contracts. I currently
+                    support an internal research and development project that involves containerizing components of our
+                    software suite via Docker containers to deploy with Kubernetes. Even though I have over 5 years of
+                    experience doing what I do, and am constantly learning new skills and pushing myself as an engineer.
+                </p>
+            </div>
+
+            <div class="about-block">
+                <img src="/img/about/bio/bu.png" alt="Portrait" class="about-photo">
+                <p>
+                    I can certainly claim—beyond a shadow of a doubt—that CS601 is the most enjoyable class I have taken
+                    through Boston University. I have no HTML or JavaScript experience, so I have learned plenty about
+                    the power of web development, and I intend to continue harnessing what I have learned in personal
+                    projects going forward.
+                </p>
+            </div>
+
+            <div class="about-block">
+                <img src="/img/about/bio/siblings.jpg" alt="Portrait" class="about-photo">
+                <p>
+                    Growing up, I lived in a town called Vestal, NY. I have three older brothers, and a younger sister,
+                    whom my parents adopted from China back in 2000. I cannot stress how much my family blessed me over
+                    the years, as I would not be the man I am today without their love and guidance. An interesting fact
+                    about me: I have type 1 diabetes. This has posed a great deal of personal challenges, but my parents
+                    and siblings helped support me tremendously. Today, I am able to manage it very well through diet
+                    and emergent technological advances.
+                </p>
+            </div>
+        </section>
+
+        <p>Outside of work and school, I have a number of hobbies and interests.</p>
+
+        <section class="about-section container alt-start">
+            <div class="about-block">
+                <img src="/img/about/bio/gym.jpg" alt="Portrait" class="about-photo">
+                <p>
+                    After work every day, I make sure to exercise for about an hour, usually through weightlifting. I
+                    also have taken a liking to crossfit-style workouts, but I am currently recovering from stress
+                    fractures in my shins (which I got from running too much with poor footwear).
+                </p>
+            </div>
+
+            <div class="about-block">
+                <img src="/img/about/bio/youth.jpg" alt="Portrait" class="about-photo">
+                <p>
+                    My wife and I spend a lot of time at our church, where we volunteer as leaders in the youth group.
+                    Every Wednesday, we work with teenagers (grades 6-12) and help them grow in faith and discipline as
+                    they become young adults. In recent months, the weekly attendance has grown to about 120 students.
+                    After the youth pastor gives a message, I co-lead a discussion group of 10-11th grade boys with one
+                    of my best friends. In fact, most of my strongest relationships developed through involvement in my
+                    church.
+                </p>
+            </div>
+
+            <div class="about-block">
+                <img src="/img/about/bio/dnd.jpg" alt="Portrait" class="about-photo">
+                <p>
+                    In college, I learned about the tabletop roleplaying game Dungeons & Dragons. I actively participate
+                    in this hobby when I can, as both a player and a dungeon master. Before getting married, I spent two
+                    years in a campaign with some coworkers from Lockheed Martin. I also led a short campaign with some
+                    of my friends in the summer of 2024. As a wedding gift, my groomsmen bought me a 3D resin printer,
+                    which helped me print dozens of miniatures I used when I play. I rode the D&D popularity wave as it
+                    became very mainstream over the last 10 years. It has also sparked more of my creative interests to
+                    read, write, and draw.
+                </p>
+            </div>
+
+            <div class="about-block">
+                <img src="/img/about/bio/worship.jpg" alt="Portrait" class="about-photo">
+                <p>
+                    I have always had an interest in music. I played string bass in my school orchestra growing up, and
+                    I joined the select choir and school musical my senior year. I have had countless opportunities to
+                    play bass guitar and sing on the worship team at my church as well as other local community groups.
+                    In my spare time, I have been taking up guitar, teaching myself chords to play some of my favorite
+                    songs.
+                </p>
+            </div>
+        </section>
+
+        <!-- Favorites Section -->
+        <section class="favorites-section" id="movies">
+            <h2>Favorite Movies</h2>
+            <div class="favorites-row" id="movies-row"></div>
+        </section>
+
+        <section class="favorites-section" id="tv">
+            <h2>Favorite TV Shows</h2>
+            <div class="favorites-row" id="tv-row"></div>
+        </section>
+
+        <section class="favorites-section" id="games">
+            <h2>Favorite Video Games</h2>
+            <div class="favorites-row" id="games-row"></div>
+        </section>
+
+
+        <!-- Spotify Section -->
+        <h2>My Top Songs 2025</h2>
+        <p>Here are the top 100 songs I listened to on repeat this year:</p>
+        <section class="about-spotify">
+            <iframe src="https://open.spotify.com/embed/playlist/37i9dQZEVXdc2LYUimEQxj?utm_source=generator&theme=0"
+                width="100%" height="500" frameborder="0" allowtransparency="true" allow="encrypted-media">
+            </iframe>
+        </section>
+    </main>
+
+    <!-- Footer Include -->
+    <div id="site-footer"></div>
+
+    <!-- Include Loader & Navigation Logic -->
+    <script src="/js/nav.js" defer></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", async () => {
+            try {
+                const response = await fetch("/data/favorites.json");
+                const data = await response.json();
+
+function populateSection(category, containerId) {
+    const container = document.getElementById(containerId);
+    data[category].forEach(item => {
+        const itemWrapper = document.createElement("div");
+        itemWrapper.className = "favorite-item"; // for styling
+
+        const link = document.createElement("a");
+        link.href = item.link;
+        link.target = "_blank";
+
+        const img = document.createElement("img");
+        img.src = item.image;
+        img.alt = item.title;
+
+        link.appendChild(img);
+
+        const title = document.createElement("p");
+        title.textContent = item.title;
+
+        itemWrapper.appendChild(link);
+        itemWrapper.appendChild(title);
+        container.appendChild(itemWrapper);
+    });
+}
+
+
+                populateSection("movies", "movies-row");
+                populateSection("tv", "tv-row");
+                populateSection("games", "games-row");
+
+            } catch (err) {
+                console.error("Failed to load favorites.json", err);
+            }
+        });
+    </script>
+</body>
+
+</html>

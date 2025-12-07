@@ -1,0 +1,83 @@
+{
+  "movies": [
+    {
+      "title": "The Lord of the Rings: The Return of the King",
+      "image": "/img/about/movies/lotr.jpg",
+      "link": "https://www.imdb.com/title/tt0167260/"
+    },
+    {
+      "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "image": "/img/about/movies/pirates.jpg",
+      "link": "https://www.imdb.com/title/tt0325980/"
+    },
+    {
+      "title": "Baby Driver",
+      "image": "/img/about/movies/baby_driver.jpg",
+      "link": "https://www.imdb.com/title/tt3890160/"
+    },
+    {
+      "title": "Princess Mononoke",
+      "image": "/img/about/movies/mononoke.jpg",
+      "link": "https://www.imdb.com/title/tt0119698/"
+    },
+    {
+      "title": "Coco",
+      "image": "/img/about/movies/coco.jpg",
+      "link": "https://www.imdb.com/title/tt2380307/"
+    }
+  ],
+  "tv": [
+    {
+      "title": "Avatar: The Last Airbender",
+      "image": "/img/about/tv/atla.jpg",
+      "link": "https://www.imdb.com/title/tt0417299/"
+    },
+    {
+      "title": "Over the Garden Wall",
+      "image": "/img/about/tv/otgw.jpg",
+      "link": "https://www.imdb.com/title/tt3718778/"
+    },
+    {
+      "title": "Community",
+      "image": "/img/about/tv/community.jpg",
+      "link": "https://www.imdb.com/title/tt1439629/"
+    },
+    {
+      "title": "Phineas and Ferb",
+      "image": "/img/about/tv/pandf.jpg",
+      "link": "https://www.imdb.com/title/tt0852863/"
+    },
+    {
+      "title": "Final Space",
+      "image": "/img/about/tv/final_space.jpg",
+      "link": "https://www.imdb.com/title/tt6317068/"
+    }
+  ],
+  "games": [
+    {
+      "title": "EarthBound",
+      "image": "/img/about/games/earthbound.jpg",
+      "link": "https://www.imdb.com/title/tt0208332/"
+    },
+    {
+      "title": "Sonic Adventure 2: Battle",
+      "image": "/img/about/games/sa2.jpg",
+      "link": "https://www.imdb.com/title/tt22445262/"
+    },
+    {
+      "title": "Paper Mario: The Thousand Year Door",
+      "image": "/img/about/games/paper.jpg",
+      "link": "https://www.imdb.com/title/tt0419020/"
+    },
+    {
+      "title": "Pokémon Gold Version",
+      "image": "/img/about/games/pokemon.jpg",
+      "link": "https://www.imdb.com/title/tt0310011/"
+    },
+    {
+      "title": "Hyper Light Drifter",
+      "image": "/img/about/games/hld.jpg",
+      "link": "https://www.imdb.com/title/tt6231878/"
+    }
+  ]
+}

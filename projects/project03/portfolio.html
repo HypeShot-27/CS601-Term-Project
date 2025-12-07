@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CS601 Assignment 3 - Matthew Van Gorden</title>
+    <style>
+        /* ====== GLOBAL STYLES ====== */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            grid-template-rows: auto 1fr auto;
+            min-height: 100vh;
+        }
+
+        header,
+        footer {
+            grid-column: 1 / -1;
+            display: flex;
+            /* Flexbox requirement */
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            background-color: #333;
+            color: white;
+        }
+
+        /* ====== SIDEBAR ====== */
+        aside {
+            background-color: #f4f4f4;
+            padding: 1rem;
+            border-right: 1px solid #ccc;
+        }
+
+        aside h2 {
+            margin-top: 0;
+        }
+
+        /* Attribute Selector */
+        a[target="_blank"] {
+            color: teal;
+            font-weight: bold;
+        }
+
+        /* ====== MAIN GRID ====== */
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            padding: 1rem;
+        }
+
+        .project {
+            background: #fff;
+            padding: 1rem;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            position: relative;
+            transition: transform 0.2s;
+        }
+
+        .projects-grid {
+            padding: 1rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+
+        /* Pseudo-class :hover */
+        .project:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Pseudo-class :nth-child */
+        .project:nth-child(odd) {
+            border-left: 5px solid #750808;
+        }
+
+        .project:nth-child(even) {
+            border-left: 5px solid #000000;
+        }
+
+        /* Pseudo-element ::before */
+        /* Decorative bar on right side of card */
+        .project::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 10px;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.1);
+            border-radius: 0 6px 6px 0;
+        }
+
+        /* Ensure images fit within project card */
+        .project img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 6px;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Combinator: Adjacent Sibling */
+        h3+p {
+            font-style: italic;
+            color: #555;
+        }
+
+        /* Pseudo-class :focus */
+        nav a:focus {
+            outline: 2px dashed yellow;
+        }
+
+        footer {
+            background: #222;
+            color: #ddd;
+        }
+
+        /* ====== RESPONSIVE ====== */
+        @media (max-width: 700px) {
+            body {
+                grid-template-columns: 1fr;
+            }
+
+            aside {
+                grid-row: 2;
+                border-right: none;
+                border-top: 1px solid #ccc;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="assets/logo.png" alt="Logo" style="width:150 px; height:150px; margin-right:10px;">
+        <h1>Matt's Portfolio</h1>
+        <nav>
+            <a href="portfolio.html" tabindex="0">Projects</a>
+            <a href="contact.html" tabindex="0">Contact</a>
+            <a href="about.html" tabindex="0">About</a>
+        </nav>
+    </header>
+
+    <aside>
+        <h2>Matt Van Gorden</h2>
+        <p>Software Engineer with many prestigious accomplishments. See my portfolio for my work.</p>
+        <p><a href="assets/vangorden_resume.pdf" target="_blank">My Resume</a></p>
+    </aside>
+
+    <main>
+        <div class="projects-grid">
+            <div class="project">
+                <img src="assets/portal.webp" alt="Project image">
+                <h3>Portal to Mars</h3>
+                <p>Without over-complicating things, it's a portal to Mars. You go through it, and you're on Mars.</p>
+            </div>
+
+            <div class="project">
+                <img src="assets/poke_ball.png" alt="Project image">
+                <h3>Poké Ball</h3>
+                <p>A device you can use to house your favorite animal companions, and it fits in the palm of your hand.
+                    Just
+                    throw the ball at your pet, and it will be stored safely and comfortably inside. Press the button or
+                    throw it to let them back out and fight.</p>
+            </div>
+
+            <div class="project">
+                <img src="assets/iron_man.jpg" alt="Project image">
+                <h3>Iron Man Armor</h3>
+                <p>A full-body mechanized suit, complete with rockets in the palms and feet, as well as various weapon
+                    systems installed throughout. The visor GUI will display the user's vitals, geolocation, and
+                    targeting
+                    system. The chest contains an arc reactor for power, and the suit includes a fully integrated
+                    Artificial Intelligence that speaks to the user through the helmet speakers.
+                </p>
+            </div>
+
+            <div class="project">
+                <img src="assets/lightsaber.avif" alt="Project image">
+                <h3>Lightsaber</h3>
+                <p>A weapon of legend wielded by members of the Jedi Order. The hilt contains a mined kyber crystal for
+                    energy. When the user presses the button, the laser sword alights. Extreme caution is advised, as
+                    this
+                    device can be used to slice through the hardest of materials with ease.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Matthew Van Gorden</p>
+        <p>Designed with HTML5 & CSS3</p>
+    </footer>
+</body>
+
+</html>

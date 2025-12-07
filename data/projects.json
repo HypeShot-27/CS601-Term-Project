@@ -1,0 +1,32 @@
+[
+    {
+        "title": "Interactive Web Form with JavaScript",
+        "description": "Assignment 01",
+        "thumbnail": "/projects/assets/thumbnail01.jpg",
+        "link": "/projects/project01/assignment.html"
+    },
+    {
+        "title": "Asynchronous Web App Development",
+        "description": "Assignment 02",
+        "thumbnail": "/projects/assets/thumbnail02.jpg",
+        "link": "/projects/project02/assignment02.html"
+    },
+    {
+        "title": "Portfolio",
+        "description": "Assignment 03",
+        "thumbnail": "/projects/assets/thumbnail03.jpg",
+        "link": "/projects/project03/portfolio.html"
+    },
+    {
+        "title": "Building a Country Management System with TypeScript",
+        "description": "Assignment 04",
+        "thumbnail": "/projects/assets/thumbnail04.jpg",
+        "link": "/projects/project04/public/index.html"
+    },
+    {
+        "title": "Inventory Management Application",
+        "description": "Assignment 05/06",
+        "thumbnail": "/projects/assets/thumbnail05-06.jpg",
+        "link": "/projects/project05-06/index.html"
+    }
+]

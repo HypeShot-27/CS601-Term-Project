@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CS601 Assignment 2 - Matthew Van Gorden</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #fafafa;
+        }
+
+        h1 {
+            margin: 0 0 10px 0;
+        }
+
+        #animals {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+            padding: 10px;
+            border: 2px dashed #ccc;
+            border-radius: 8px;
+            min-height: 30px;
+            background: #fff;
+        }
+
+        .item {
+            padding: 8px 12px;
+            border-radius: 6px;
+            background: #ccc;
+            user-select: none;
+            cursor: grab;
+            transition: transform 0.08s ease, box-shadow 0.08s ease;
+            display: inline-block;
+        }
+
+        .item:active {
+            cursor: grabbing;
+        }
+
+        .item.mammal {
+            background: #ffdede;
+        }
+
+        .item.bird {
+            background: #f4efc5;
+        }
+
+        .item.reptile {
+            background: #d5fdc1;
+        }
+
+        .item.fish {
+            background: #c0def8;
+        }
+
+        .item.dragging {
+            opacity: 0.6;
+            transform: scale(0.97);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .zones {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+
+        .zone-items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .dropzone {
+            width: 40%;
+            min-height: 150px;
+            border: 2px dashed #aaa;
+            border-radius: 10px;
+            padding: 10px;
+            background: #fff;
+            transition: background 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            gap: 0px;
+            align-items: flex-start;
+        }
+
+        .dropzone.over {
+            background: #e0f7fabe;
+        }
+
+        .dropzone h2 {
+            margin-top: 0;
+        }
+
+        #mammal-zone h2 {
+            color: #e05c5c;
+        }
+
+        #bird-zone h2 {
+            color: #e2d346;
+        }
+
+        #reptile-zone h2 {
+            color: #7de24a;
+        }
+
+        #fish-zone h2 {
+            color: #3984c6;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>CS601 Assignment 2 - Matthew Van Gorden</h1>
+    <h2>Animals</h2>
+    <div id="animals"></div>
+
+    <div class="zones">
+        <div id="mammal-zone" class="dropzone">
+            <h2>Mammals</h2>
+            <div class="zone-items"></div>
+        </div>
+        <div id="bird-zone" class="dropzone">
+            <h2>Birds</h2>
+            <div class="zone-items"></div>
+        </div>
+        <div id="reptile-zone" class="dropzone">
+            <h2>Reptiles</h2>
+            <div class="zone-items"></div>
+        </div>
+        <div id="fish-zone" class="dropzone">
+            <h2>Fish</h2>
+            <div class="zone-items"></div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const allItemsContainer = document.getElementById("animals");
+            const mammalZone = document.getElementById("mammal-zone");
+            const birdZone = document.getElementById("bird-zone");
+            const reptileZone = document.getElementById("reptile-zone");
+            const fishZone = document.getElementById("fish-zone");
+
+            function shuffleArray(array) {
+                for (let i = array.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [array[i], array[j]] = [array[j], array[i]]; // swap
+                }
+                return array;
+            }
+
+            // Fetch JSON data
+            fetch("animals.json")
+                .then((response) => response.json())
+                .then((data) => {
+                    console.log("Fetched data:", data);
+                    let allItems = [...data.mammals, ...data.birds, ...data.reptiles, ...data.fish];
+                    allItems = shuffleArray(allItems);
+                    displayItems(allItems);
+                })
+                .catch((error) => console.error("Error fetching data:", error));
+
+            // Display items in the Animals zone
+            function displayItems(items) {
+                items.forEach((item) => {
+                    const div = document.createElement("div");
+                    div.textContent = item.name;
+                    div.classList.add("item"); //, item.category);
+                    div.setAttribute("draggable", true);
+                    div.dataset.category = item.category;
+                    div.id = `item-${item.id}`;
+
+                    // Drag start event
+                    div.addEventListener("dragstart", (e) => {
+                        e.dataTransfer.setData("text/plain", e.target.id);
+                    });
+
+                    allItemsContainer.appendChild(div);
+                });
+            }
+
+            function checkCompletion() {
+                const allItemsContainer = document.getElementById("animals");
+                // If there are no items left in All Items zone
+                if (allItemsContainer.children.length === 0) {
+                    alert("You did it!");
+                }
+            }
+
+            // Ensure zones exist before adding listeners
+            if (mammalZone && birdZone && reptileZone && fishZone && allItemsContainer) {
+                [mammalZone, birdZone, reptileZone, fishZone, allItemsContainer].forEach((zone) => {
+                    zone.addEventListener("dragover", (e) => {
+                        e.preventDefault();
+                    });
+                    zone.addEventListener("dragenter", () => {
+                        zone.classList.add("over");
+                    });
+                    zone.addEventListener("dragleave", () => {
+                        zone.classList.remove("over");
+                    });
+                    zone.addEventListener("dragend", () => {
+                        zone.classList.remove("over");
+                    });
+                });
+
+                const mammalItemsContainer = mammalZone.querySelector('.zone-items');
+                const birdItemsContainer = birdZone.querySelector('.zone-items');
+                const reptileItemsContainer = reptileZone.querySelector('.zone-items');
+                const fishItemsContainer = fishZone.querySelector('.zone-items');
+
+                // Drop logic
+                mammalZone.addEventListener("drop", (e) => {
+                    e.preventDefault();
+                    const id = e.dataTransfer.getData("text/plain");
+                    const draggedItem = document.getElementById(id);
+                    if (draggedItem.dataset.category === "mammal") {
+                        mammalItemsContainer.appendChild(draggedItem);
+                        draggedItem.classList.add("mammal");
+                        checkCompletion();
+                    } else {
+                        alert("Only mammals can go here!");
+                        mammalZone.classList.remove("over");
+                    }
+                });
+
+                birdZone.addEventListener("drop", (e) => {
+                    e.preventDefault();
+                    const id = e.dataTransfer.getData("text/plain");
+                    const draggedItem = document.getElementById(id);
+                    if (draggedItem.dataset.category === "bird") {
+                        birdItemsContainer.appendChild(draggedItem);
+                        draggedItem.classList.add("bird");
+                        checkCompletion();
+                    } else {
+                        alert("Only birds can go here!");
+                        birdZone.classList.remove("over");
+                    }
+                });
+
+                reptileZone.addEventListener("drop", (e) => {
+                    e.preventDefault();
+                    const id = e.dataTransfer.getData("text/plain");
+                    const draggedItem = document.getElementById(id);
+                    if (draggedItem.dataset.category === "reptile") {
+                        reptileItemsContainer.appendChild(draggedItem);
+                        draggedItem.classList.add("reptile");
+                        checkCompletion();
+                    } else {
+                        alert("Only reptiles can go here!");
+                        reptileZone.classList.remove("over");
+                    }
+                });
+
+                fishZone.addEventListener("drop", (e) => {
+                    e.preventDefault();
+                    const id = e.dataTransfer.getData("text/plain");
+                    const draggedItem = document.getElementById(id);
+                    if (draggedItem.dataset.category === "fish") {
+                        fishItemsContainer.appendChild(draggedItem);
+                        draggedItem.classList.add("fish");
+                        checkCompletion();
+                    } else {
+                        alert("Only fish can go here!");
+                        fishZone.classList.remove("over");
+                    }
+                });
+
+                allItemsContainer.addEventListener("drop", (e) => {
+                    e.preventDefault();
+                    const id = e.dataTransfer.getData("text/plain");
+                    const draggedItem = document.getElementById(id);
+                    e.currentTarget.appendChild(draggedItem);
+                    draggedItem.classList.remove("mammal", "bird", "reptile", "fish");
+                });
+
+            } else {
+                console.error("One or more drop zones not found in HTML.");
+            }
+        });
+
+    </script>
+</body>
+
+</html>

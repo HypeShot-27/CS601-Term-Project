@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        const theme = localStorage.getItem("theme");
+        if (theme === "dark") {
+            document.documentElement.classList.add("dark");
+        }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="icon" href="/img/logo_light.svg" type="image/x-icon">
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main id="main-content">
+        <h1>Image Gallery</h1>
+        <div class="gallery" id="gallery-container">
+            <!-- Cards will be dynamically loaded here -->
+        </div>
+        <!-- Lightbox overlay -->
+        <div id="lightbox" class="lightbox">
+            <span id="lightbox-close" class="lightbox-close">&times;</span>
+            <button id="lightbox-prev" class="lightbox-nav">&#10094;</button>
+            <button id="lightbox-next" class="lightbox-nav">&#10095;</button>
+            <div class="lightbox-content">
+                <h2 id="lightbox-album-title" class="lightbox-album-title"></h2>  
+                <img id="lightbox-image" src="" alt="">
+                <div class="lightbox-info">
+                    <h3 id="lightbox-title"></h3>
+                    <p id="lightbox-description"></p>
+                    <p id="lightbox-date" style="font-style:italic"></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="/js/nav.js" defer></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const lightbox = document.getElementById("lightbox");
+            const lbImage = document.getElementById("lightbox-image");
+            const lbTitle = document.getElementById("lightbox-title");
+            const lbDesc = document.getElementById("lightbox-description");
+            const lbDate = document.getElementById("lightbox-date");
+            const lbClose = document.getElementById("lightbox-close");
+            const lbPrev = document.getElementById("lightbox-prev");
+            const lbNext = document.getElementById("lightbox-next");
+            const container = document.getElementById("gallery-container");
+
+            let currentIndex = 0;
+            let galleryData = [];
+
+            let currentAlbumIndex = 0;
+            let currentPhotoIndex = 0;
+
+            // Open lightbox for the clicked image
+            function openLightbox(albumIndex, photoIndex) {
+                const album = galleryData[albumIndex];  // Get the album by index
+                const item = album.photos[photoIndex];  // Get the photo from the album using photoIndex
+
+                // Debug: Log the album and the selected photo
+                console.log('Opening lightbox for album:', albumIndex, 'photo:', photoIndex);
+                console.log('Selected photo:', item);
+
+                if (!item || !item.image) {
+                    console.error("Invalid image path", item);
+                    return;
+                }
+
+                // Update the lightbox image
+                lbImage.src = item.image;
+                lbTitle.textContent = item.title;
+                lbDesc.textContent = item.description;
+                lbDate.textContent = item.date || "";
+
+                // Set album title above the image
+                const lbAlbumTitle = document.getElementById("lightbox-album-title");
+                lbAlbumTitle.textContent = album.albumTitle;
+
+                lightbox.style.display = "flex";  // Show the lightbox
+
+                currentAlbumIndex = albumIndex;
+                currentPhotoIndex = photoIndex;
+            }
+
+            // Close the lightbox
+            function closeLightbox() { lightbox.style.display = "none"; }
+            // Show next photo
+            function showNext() {
+                const album = galleryData[currentAlbumIndex];
+
+                // If we are at the last photo of the current album, move to the next album
+                if (currentPhotoIndex === album.photos.length - 1) {
+                    currentAlbumIndex = (currentAlbumIndex + 1) % galleryData.length;  // Move to the next album
+                    currentPhotoIndex = 0;  // Reset to the first photo of the next album
+                } else {
+                    currentPhotoIndex++;  // Move to the next photo within the current album
+                }
+
+                openLightbox(currentAlbumIndex, currentPhotoIndex);
+            }
+
+            // Show previous photo
+            function showPrev() {
+                const album = galleryData[currentAlbumIndex];
+
+                // If we are at the first photo of the current album, move to the previous album
+                if (currentPhotoIndex === 0) {
+                    currentAlbumIndex = (currentAlbumIndex - 1 + galleryData.length) % galleryData.length;  // Move to the previous album
+                    currentPhotoIndex = galleryData[currentAlbumIndex].photos.length - 1;  // Set to the last photo of the previous album
+                } else {
+                    currentPhotoIndex--;  // Move to the previous photo within the current album
+                }
+
+                openLightbox(currentAlbumIndex, currentPhotoIndex);
+            }
+            lbClose.addEventListener("click", closeLightbox);
+            lbNext.addEventListener("click", showNext);
+            lbPrev.addEventListener("click", showPrev);
+            lightbox.addEventListener("click", e => { if (e.target === lightbox) closeLightbox(); });
+
+            // Load the gallery data from JSON
+            async function loadGallery() {
+                try {
+                    const response = await fetch("/data/gallery.json");
+                    galleryData = await response.json();
+                    container.innerHTML = "";
+
+                    // Loop through albums
+
+
+                    galleryData.forEach((album, albumIndex) => {
+                        const albumContainer = document.createElement("div");
+                        albumContainer.className = "album-container"; // Add a class for styling
+
+                        // Create album title
+                        const albumTitle = document.createElement("h2");
+                        albumTitle.textContent = album.albumTitle;
+                        albumContainer.appendChild(albumTitle);
+
+                        // Create grid for photos in the album
+                        const galleryInner = document.createElement("div");
+                        galleryInner.className = "gallery-inner"; // Wrap the images of the album
+
+                        // Loop through photos in each album
+                        album.photos.forEach((item, photoIndex) => {
+                            const card = document.createElement("div");
+                            card.className = "card";
+                            card.innerHTML = `
+                                            <div class="card-inner">
+                                                <div class="card-front">
+                                                    <img src="${item.image}" alt="${item.title}">
+                                                </div>
+                                                <div class="card-back">
+                                                    <div class="card-back-image" style="background-image: url('${item.image}');"></div>
+                                                    <div class="card-back-overlay">
+                                                        <h3>${item.title}</h3>
+                                                        <p>${item.description}</p>
+                                                        ${item.date ? `<p class="date">${item.date}</p>` : ""}
+                                                        <button class="fullscreen-btn">🔍</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        `;
+
+                            // Flip card on click (ignore fullscreen button)
+                            card.addEventListener("click", e => {
+                                if (!e.target.classList.contains("fullscreen-btn")) {
+                                    document.querySelectorAll(".card.flipped").forEach(flipCard => {
+                                        if (flipCard !== card) flipCard.classList.remove("flipped");
+                                    });
+                                    card.classList.toggle("flipped");
+                                }
+                            });
+
+                            // Fullscreen button
+                            card.querySelector(".fullscreen-btn").addEventListener("click", (e) => {
+                                e.stopPropagation();  // Prevent the card flip event from firing
+
+                                // Log current album and photo index for debugging
+                                console.log('Clicked albumIndex:', albumIndex, 'photoIndex:', photoIndex);
+
+                                // Call openLightbox with the correct indices
+                                openLightbox(albumIndex, photoIndex);
+                            });
+
+                            galleryInner.appendChild(card);
+                        });
+
+                        albumContainer.appendChild(galleryInner);
+                        container.appendChild(albumContainer);
+                    });
+
+
+                } catch (err) {
+                    console.error("Failed to load gallery JSON", err);
+                    container.innerHTML = "<p>Failed to load gallery.</p>";
+                }
+            }
+
+            loadGallery();
+        });
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CS601 Assignment 1 - Van Gorden</title>
+</head>
+<body>
+  <div class="container">
+    <form id="subscriptionForm" novalidate>
+      <label for="firstName">First Name</label>
+      <input id="firstName" type="text">
+      <div class="error" id="firstNameError"></div>
+
+      <label for="lastName">Last Name</label>
+      <input id="lastName" type="text">
+      <div class="error" id="lastNameError"></div>
+
+      <label for="email">Email</label>
+      <input id="email" type="email">
+      <div class="error" id="emailError"></div>
+
+      <label for="package">Package</label>
+      <select id="package" aria-label="Package selection">
+        <option value="">Select a package</option>
+        <option>Bronze</option>
+        <option>Silver</option>
+        <option>Gold</option>
+        <option>Platinum</option>
+      </select>
+      <div class="error" id="packageError"></div>
+
+      <div class="checkbox-row">
+        <input id="subscribe" type="checkbox">
+        <label for="subscribe" style="margin:0;font-weight:600">Subscribe</label>
+      </div>
+      <div class="error" id="subscribeError"></div>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <!-- result area remains below the form -->
+    <div id="result" aria-live="polite"></div>
+  </div>
+
+  <script>
+    const form = document.getElementById('subscriptionForm');
+    const resultDiv = document.getElementById('result');
+    const firstName = document.getElementById('firstName');
+    const lastName = document.getElementById('lastName');
+    const email = document.getElementById('email');
+    const pkg = document.getElementById('package');
+    const subscribe = document.getElementById('subscribe');
+
+    const hasTwoAlpha = value => /^[A-Za-z][A-Za-z\s'-]{1,}$/.test(value.trim());
+    const validEmail = value => /^\S+@\S+\.\S+$/.test(value.trim());
+    const validPackage = value => ['Bronze', 'Silver', 'Gold', 'Platinum'].includes(value);
+    const isSubscribed = checked => checked === true;
+
+    const clearErrors = () => {
+      document.querySelectorAll('.error').forEach(div => div.textContent = '');
+    };
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      clearErrors();
+      resultDiv.textContent = '';
+
+      const data = {
+        firstName: firstName.value,
+        lastName: lastName.value,
+        email: email.value,
+        package: pkg.value,
+        subscribe: subscribe.checked
+      };
+
+      // validate every field in form
+      const validations = [
+        { valid: hasTwoAlpha(data.firstName), errorId: 'firstNameError', msg: 'First name must have at least two letters' },
+        { valid: hasTwoAlpha(data.lastName), errorId: 'lastNameError', msg: 'Last name must have at least two letters' },
+        { valid: validEmail(data.email), errorId: 'emailError', msg: 'Email must be in a valid format' },
+        { valid: validPackage(data.package), errorId: 'packageError', msg: 'Please select a package to continue' },
+        { valid: isSubscribed(data.subscribe), errorId: 'subscribeError', msg: 'Please check the Subscribe box to continue' }
+      ];
+
+      // check if any of the fields are not valid
+      const failed = validations.filter(v => !v.valid);
+      failed.map(f => document.getElementById(f.errorId).textContent = f.msg);
+      if (failed.length > 0) return;
+
+      // successful form filled
+      const summary = `
+        <p>Thank you, ${data.firstName} ${data.lastName}, for subscribing!</p>
+        <p>Your email ${data.email} is registered with our ${data.package} package.</p>
+      `;
+
+      resultDiv.innerHTML = summary;
+
+      // hide the form when successful summary shows
+      form.style.display = 'none';
+
+      // add back button for ease of navigation
+      const backButton = document.createElement('button');
+      backButton.textContent = '<';
+      backButton.type = 'button';
+      backButton.style.marginTop = '10px';
+      resultDiv.insertBefore(backButton, resultDiv.firstChild);
+
+      backButton.addEventListener('click', () => {
+        form.reset();
+        resultDiv.innerHTML = '';
+        form.style.display = 'block';
+      });
+    });
+  </script>
+</body>
+</html>

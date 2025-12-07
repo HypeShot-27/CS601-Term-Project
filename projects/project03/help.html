@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .container {
+      position: relative;
+      width: 300px;
+      height: 200px;
+      background: #3498db; /* blue backdrop */
+      margin-bottom: 40px;
+    }
+
+    .blend-box {
+      position: absolute;
+      top: 50px;
+      left: 50px;
+      width: 200px;
+      height: 100px;
+      background: rgba(255, 200, 0, 0.8); /* semi-transparent yellow/orange */
+      color: black;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    .multiply {
+      mix-blend-mode: multiply;
+    }
+
+    .exclusion {
+      mix-blend-mode: exclusion;
+    }
+
+    .luminosity {
+      mix-blend-mode: luminosity;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="blend-box multiply">Multiply</div>
+  </div>
+
+  <div class="container">
+    <div class="blend-box exclusion">Exclusion</div>
+  </div>
+
+  <div class="container">
+    <div class="blend-box luminosity">Luminosity</div>
+  </div>
+
+</body>
+</html>

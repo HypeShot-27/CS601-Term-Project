@@ -1,0 +1,110 @@
+{
+    "mammals": [
+        {
+            "id": 1,
+            "name": "Wolf",
+            "category": "mammal"
+        },
+        {
+            "id": 2,
+            "name": "Lion",
+            "category": "mammal"
+        },
+        {
+            "id": 3,
+            "name": "Elephant",
+            "category": "mammal"
+        },
+        {
+            "id": 4,
+            "name": "Rabbit",
+            "category": "mammal"
+        },
+        {
+            "id": 5,
+            "name": "Bear",
+            "category": "mammal"
+        }
+    ],
+    "birds": [
+        {
+            "id": 6,
+            "name": "Eagle",
+            "category": "bird"
+        },
+        {
+            "id": 7,
+            "name": "Turkey",
+            "category": "bird"
+        },
+        {
+            "id": 8,
+            "name": "Robin",
+            "category": "bird"
+        },
+        {
+            "id": 9,
+            "name": "Peacock",
+            "category": "bird"
+        },
+        {
+            "id": 10,
+            "name": "Seagull",
+            "category": "bird"
+        }
+    ],
+    "reptiles": [
+        {
+            "id": 11,
+            "name": "Gecko",
+            "category": "reptile"
+        },
+        {
+            "id": 12,
+            "name": "Turtle",
+            "category": "reptile"
+        },
+        {
+            "id": 13,
+            "name": "Iguana",
+            "category": "reptile"
+        },
+        {
+            "id": 14,
+            "name": "Crocodile",
+            "category": "reptile"
+        },
+        {
+            "id": 15,
+            "name": "Snake",
+            "category": "reptile"
+        }
+    ],
+    "fish": [
+        {
+            "id": 16,
+            "name": "Goldfish",
+            "category": "fish"
+        },
+        {
+            "id": 17,
+            "name": "Shark",
+            "category": "fish"
+        },
+        {
+            "id": 18,
+            "name": "Salmon",
+            "category": "fish"
+        },
+        {
+            "id": 19,
+            "name": "Trout",
+            "category": "fish"
+        },
+        {
+            "id": 20,
+            "name": "Eel",
+            "category": "fish"
+        }
+    ]
+}

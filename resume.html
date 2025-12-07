@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        const theme = localStorage.getItem("theme");
+        if (theme === "dark") {
+            document.documentElement.classList.add("dark");
+        }
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Van Gorden Résumé</title>
+    <link rel="icon" href="/img/logo_light.svg" type="image/x-icon">
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+
+<body>
+
+    <!-- Header Include -->
+    <div id="site-header"></div>
+
+    <!-- Main Page Content -->
+    <main id="main-content">
+        <h1>Résumé</h1>
+
+        <section class="resume-content container">
+
+            <!-- Name -->
+            <div class="resume-name">Matthew Van Gorden</div>
+
+            <!-- Contact Cards -->
+            <div class="resume-cards">
+                <div class="resume-card">
+                    <h3><u>Home</u></h3>
+                    <p>220 Brinkman Rd, Brackney, PA 18812</p>
+                    <p><em>(607) 427-2552</em></p>
+                    <p>mlvangorden@gmail.com</p>
+                </div>
+                <div class="resume-card">
+                    <h3><u>Work</u></h3>
+                    <p>1801 NY-17C, Owego, NY 13827</p>
+                    <p><em>(607) 751-4797</em></p>
+                    <p>matthew.van.gorden@lmco.com</p>
+                </div>
+            </div>
+
+            <!-- Professional Experience -->
+            <h2>Professional Experience</h2>
+
+            <h3>Lockheed Martin — Owego, NY</h3>
+            <p><em>Software Engineer</em></p>
+            <p><em>May 2020 — Present</em></p>
+            <ul>
+                <li>Working as a developer with Agile software team in Electronic Warfare program</li>
+                <li>Analyzed data via JIRA to calculate earned value for project management</li>
+                <li>Acting as product owner for Airborne Electronic Warfare for military as well as internal R&D</li>
+                <li>Developing in Ada, C, and C++ utilizing containerized applications and Kubernetes</li>
+                <li>Developing software interface following EW open architecture standard Big Iron</li>
+                <li>Developed software interface adhering to military standards for Vehicle Integration for C4ISR/EW
+                    Interoperability (VICTORY) and Modular Open Radio Frequency Architecture (MORA)</li>
+            </ul>
+
+            <h3>Avangrid, Inc. - New York State Electric & Gas — Vestal, NY</h3>
+            <p><em>Gas Operations - Process Improvement Engineering Intern</em></p>
+            <p><em>May 2019 — March 2020</em></p>
+            <ul>
+                <li>Worked full time as a summer intern</li>
+                <li>In a group of 6 interns, generated and optimized digital forms for use by roughly 300 field workers
+                    in gas operations</li>
+                <li>Utilized LocusView to make necessary alterations to forms, fulfilling standard operation and
+                    maintenance protocol</li>
+            </ul>
+
+            <!-- Technical Skills -->
+            <h2>Technical Skills</h2>
+
+            <div class="skills-grid">
+                <div class="skills-column">
+                    <p><strong>Languages:</strong></p>
+                    <ul>
+                        <li>C++</li>
+                        <li>C</li>
+                        <li>Ada</li>
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>Swift</li>
+                    </ul>
+                </div>
+
+                <div class="skills-column">
+                    <p><strong>Software and OS:</strong></p>
+                    <ul>
+                        <li>Microsoft Visual Studio</li>
+                        <li>GNAT Pro Studio</li>
+                        <li>Eclipse</li>
+                        <li>Kubernetes</li>
+                        <li>Docker</li>
+                        <li>Atom</li>
+                        <li>XCode</li>
+                        <li>CLion</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Education -->
+            <h2>Education</h2>
+            <h3>Binghamton University, SUNY — Vestal, NY</h3>
+            <p><em>Overall GPA: 3.77</em></p>
+            <p><em>Graduated: May 2020</em></p>
+            <div class="resume-cards">
+                <div class="resume-card">
+                    <h3><u>Watson School of Engineering and Applied Science</u></h3>
+                    <p><strong>Bachelor of Science in Computer Science</strong></p>
+                    <p>Major GPA: <em>3.74</em></p>
+                    <p><em>Dean's List Spring 2019</em></p>
+                </div>
+                <div class="resume-card">
+                    <h3><u>Harpur College of Arts and Sciences</u></h3>
+                    <p><strong>Bachelor of Arts in English Literature and Rhetoric</strong></p>
+                    <p>Major GPA: <em>3.81</em></p>
+                    <p><em>Dean's List Spring 2019</em></p>
+                </div>
+            </div>
+
+            <p><strong>Relevant Coursework:</strong></p>
+
+            <div class="skills-grid">
+                <div class="skills-column">
+                    <ul>
+                        <li>Software Engineering</li>
+                        <li>Project Management</li>
+                        <li>Programming Languages</li>
+                        <li>Computer Networks</li>
+                        <li>Game Development for Mobile Platform</li>
+                    </ul>
+                </div>
+
+                <div class="skills-column">
+                    <ul>
+                        <li>Design & Analysis of Algorithms</li>
+                        <li>Operating Systems</li>
+                        <li>Advanced Computer Architecture</li>
+                        <li>Data Structures and Algorithms</li>
+                        <li>Computer Systems Architecture and Programming</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- School Project Experience -->
+            <h2>School Project Experience</h2>
+
+            <h3>Swift Programmer</h3>
+            <div class="line-span">
+                <span>
+                    Binghamton University
+                </span>
+                <span>
+                    <em>Fall 2019</em>
+                </span>
+            </div>
+            <ul>
+                <li>Produced a mobile application that plays a game that involves moving objects through a goal to score
+                    points</li>
+                <li>Built the software in XCode and tested on iPhone</li>
+            </ul>
+
+            <h3>Java Co-Programmer</h3>
+            <div class="line-span">
+                <span>
+                    Binghamton University
+                </span>
+                <span>
+                    <em>November — December 2017</em>
+                </span>
+            </div>
+            <ul>
+                <li>Implemented a Pippin assembler in Java to assemble an assembly file and display memory content in
+                    GUI</li>
+                <li>Tested code with JUnit testing and documented with JavaDocs</li>
+            </ul>
+
+            <h3>Python Co-Programmer</h3>
+            <div class="line-span">
+                <span>
+                    Binghamton University
+                </span>
+                <span>
+                    <em>June 2016</em>
+                </span>
+            </div>
+            <ul>
+                <li>In a group of 3, produced a video game in Python that allows users to control a rocket and eliminate
+                    enemies</li>
+                <li>Designed all visual aspects, including background, title screen, and player/enemy icons</li>
+                <li>Utilized Pygame module for game implementation</li>
+            </ul>
+
+            <a class="resume-link" href="/data/vangorden_resume.pdf" target="_blank">Download PDF Version</a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer Include -->
+    <div id="site-footer"></div>
+
+    <!-- Include Loader & Navigation Logic -->
+    <script src="/js/nav.js" defer></script>
+</body>
+
+</html>

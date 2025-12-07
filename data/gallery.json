@@ -1,0 +1,406 @@
+[
+  {
+    "albumTitle": "Wedding",
+    "photos": [
+      {
+        "image": "/img/gallery/wedding/01.jpeg",
+        "title": "My Wife and I",
+        "description": "A beautiful moment from our wedding day.",
+        "date": "04-21-2024"
+      },
+      {
+        "image": "/img/gallery/wedding/02.jpeg",
+        "title": "Unity Ceremony",
+        "description": "During our ceremony, we braided a cord to signify our unity.",
+        "date": "04-21-2024"
+      },
+      {
+        "image": "/img/gallery/wedding/03.jpeg",
+        "title": "Tying the Knot",
+        "description": "This is the board with our braided knot.",
+        "date": "04-21-2024"
+      },
+      {
+        "image": "/img/gallery/wedding/04.jpeg",
+        "title": "The Moment",
+        "description": "This was our first kiss as husband and wife.",
+        "date": "04-21-2024"
+      },
+      {
+        "image": "/img/gallery/wedding/05.jpeg",
+        "title": "In Front of the Church",
+        "description": "This is one of my absolute favorite pictures from the wedding day.",
+        "date": "04-21-2024"
+      },
+      {
+        "image": "/img/gallery/wedding/06.jpeg",
+        "title": "The Bride's Family",
+        "description": "My in-laws got together for a family photo after the ceremony.",
+        "date": "04-21-2024"
+      },
+      {
+        "image": "/img/gallery/wedding/07.jpeg",
+        "title": "The Groom's Family",
+        "description": "My family got together for a family photo after the ceremony.",
+        "date": "04-21-2024"
+      },
+      {
+        "image": "/img/gallery/wedding/08.jpeg",
+        "title": "The Bridesmaids",
+        "description": "These are the girls who mean the most to my wife: sisters and friends.",
+        "date": "04-21-2024"
+      },
+      {
+        "image": "/img/gallery/wedding/09.jpeg",
+        "title": "The Groomsmen",
+        "description": "These are the guys who mean the most to me. The left side is close friends, and the right are my brothers (plus my wife's brother).",
+        "date": "04-21-2024"
+      },
+      {
+        "image": "/img/gallery/wedding/10.jpeg",
+        "title": "Sweetheart Table",
+        "description": "The beautiful setup for the sweetheart table at our reception.",
+        "date": "04-21-2024"
+      },
+      {
+        "image": "/img/gallery/wedding/11.jpeg",
+        "title": "Wedding Cake",
+        "description": "This is the amazing wedding cake.",
+        "date": "04-21-2024"
+      },
+      {
+        "image": "/img/gallery/wedding/12.jpeg",
+        "title": "Fun at the Reception",
+        "description": "The best man and maid of honor gave speeches, and we had a blast.",
+        "date": "04-21-2024"
+      }
+    ]
+  },
+  {
+    "albumTitle": "Honeymoon - St. Lucia",
+    "photos": [
+      {
+        "image": "/img/gallery/honeymoon/01.jpeg",
+        "title": "First Day on our Honeymoon",
+        "description": "Overlooking our resort as the sun begins to set.",
+        "date": "04-23-2024"
+      },
+      {
+        "image": "/img/gallery/honeymoon/02.jpeg",
+        "title": "Sandals Regency La Toc",
+        "description": "This is one of the Sandals resorts in St. Lucia. It was a marvelous place to spend our honeymoon.",
+        "date": "04-27-2024"
+      },
+      {
+        "image": "/img/gallery/honeymoon/03.jpeg",
+        "title": "Private Pool in our Villa",
+        "description": "We were given a free upgrade for our stay. We spend the week in a private two-story villa with a private pool.",
+        "date": "04-24-2024"
+      },
+      {
+        "image": "/img/gallery/honeymoon/04.jpeg",
+        "title": "Soaking up the Sun",
+        "description": "We spent a lot of time on the beach in St. Lucia. The sun was hot, and the water was crystal blue.",
+        "date": "04-25-2024"
+      },
+      {
+        "image": "/img/gallery/honeymoon/05.jpeg",
+        "title": "Vacation in the Tropics",
+        "description": "The resort had bushes with bright pink flowers growing. It really felt like a tropical vacation.",
+        "date": "04-24-2024"
+      },
+      {
+        "image": "/img/gallery/honeymoon/06.jpeg",
+        "title": "The Pitons",
+        "description": "St. Lucia has two steep mountains on one side of the islands, called the Pitons. This picture was during our tour of the island.",
+        "date": "04-26-2024"
+      },
+      {
+        "image": "/img/gallery/honeymoon/07.jpeg",
+        "title": "Mud Bath in a Volcano",
+        "description": "St. Lucia has a drive-in volcano, where a river of black water carries volcanic ash. The locals setup pools to capture the sediment, and we took hot mud baths.",
+        "date": "04-26-2024"
+      },
+      {
+        "image": "/img/gallery/honeymoon/08.jpeg",
+        "title": "Ready for Dinner",
+        "description": "The resort had plenty of amazing restaurants, all included. We packed a lot of light summer wear, even though it was mid-April.",
+        "date": "04-25-2024"
+      },
+      {
+        "image": "/img/gallery/honeymoon/09.jpeg",
+        "title": "Bands of Gold",
+        "description": "This is my favorite picture of our honeymoon. The picture cannot do justice to the beautiful beaches and blue water. And it was nice to show off our new jewelry.",
+        "date": "04-28-2024"
+      }
+    ]
+  },
+  {
+    "albumTitle": "First Anniversary - Italy",
+    "photos": [
+      {
+        "image": "/img/gallery/anniversary/01.jpeg",
+        "title": "First Meal in Italy",
+        "description": "In Rome, we found an amazing gluten free restaurant called Pizza di Trevi. This pizza was the first of many.",
+        "date": "04-15-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/02.jpeg",
+        "title": "Beautiful Italian Ambience",
+        "description": "Dinner at night in a Roman alley. The atmosphere in Italy is so different than America, especially in a city.",
+        "date": "04-15-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/03.jpeg",
+        "title": "Trevi Fountain",
+        "description": "This is one of my favorite pieces of architecture that we kept coming back to. The plaza in front of the fountain is super busy with many restaurants as well.",
+        "date": "04-16-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/04.jpeg",
+        "title": "Monument to Victor Emmanuel II",
+        "description": "On our way to the Colosseum, we happened to pass by this gigantic monument in the heart of Rome. We had never heard of this, but we decided to go in and tour around. Roma has so much incredible architecture that span millennia of history.",
+        "date": "04-16-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/05.jpeg",
+        "title": "Outside the Colosseum",
+        "description": "The Colosseum is a truly remarkable thing to behold. Even in a ruined state, it is still magnificent to behold.",
+        "date": "04-16-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/06.jpeg",
+        "title": "Inside the Colosseum",
+        "description": "The inside of the Colosseum is setup like a museum with exhibits in the walls. There are spots where you can overlook the stadium. So much fascinating history is captured in this place.",
+        "date": "04-16-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/07.jpeg",
+        "title": "School of Athens - Raphael, Vatican Museum",
+        "description": "In touring the Vatican Museum, this was the most noteworthy painting (that I was allowed to photograph). The security Sistine Chapel forbade us from taking pictures.",
+        "date": "04-17-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/08.jpeg",
+        "title": "The Rape of Proserpina - Bernini",
+        "description": "After touring the Vatican, we also toured an art gallery. The artist Bernini was heavily featured, and the tour guide was so passionate about the artistry of this sculpture in particular.",
+        "date": "04-17-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/09.jpeg",
+        "title": "Sorrento",
+        "description": "After leaving Rome, we drove down to Sorrento. This photograph overlooks the bay toward Naples and Pompeii, with Mount Vesuvius in the distance.",
+        "date": "04-18-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/10.jpeg",
+        "title": "Boat Tour",
+        "description": "We took a boat tour of the Amalfi coast. You can see the volcano behind us.",
+        "date": "04-19-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/11.jpeg",
+        "title": "Positano",
+        "description": "My wife thoroughly enjoyed the coastal towns. They remind her of images she has seen of some Grecian coastal cities.",
+        "date": "04-19-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/12.jpeg",
+        "title": "Amalfi",
+        "description": "We stopped in several towns along the coast, and each one was so vibrant and teeming with life and culture.",
+        "date": "04-19-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/13.jpeg",
+        "title": "Tourist Trap",
+        "description": "We took a walk around Amalfi to see the sights. It is so charming to see the people living there amidst the chaos of tourism. If we ever go back to Italy, we will make sure to come back to this area.",
+        "date": "04-19-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/14.jpeg",
+        "title": "Coastal Caves",
+        "description": "These are caves along the edge of the cliffside. The water here is so blue, and there are fish swimming in the crystal clear water.",
+        "date": "04-19-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/15.jpeg",
+        "title": "Easter in Tuscany",
+        "description": "On Easter Sunday, we drove up through Tuscany. We stopped in Orvieto and went to the Duomo to attend the Easter service.",
+        "date": "04-20-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/16.jpeg",
+        "title": "Easter Dinner",
+        "description": "After a hectic trek up the wrong mountain, we eventually found the vineyard we were staying at for our anniversary. The restaurant there had the most delicious steak I have ever had. A fillet stuffed with pecorino cheese, topped with bacon and truffles, drizzled with truffle oil. Who knew food could taste so good?",
+        "date": "04-20-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/17.jpeg",
+        "title": "Anniversary at the Castle",
+        "description": "We spent our anniversary at this castle vineyard. We enjoyed a walk through the gardens. We just had to be careful of the bees.",
+        "date": "04-21-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/18.jpeg",
+        "title": "Castello di Meleto",
+        "description": "This is a beautiful vineyard in the Chianti region. I'm hardly a wine connoisseur, but they had the best wines my wife and I have ever tasted.",
+        "date": "04-21-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/19.jpeg",
+        "title": "Big Bench",
+        "description": "In the vineyards, they have a big bench. It was nice to relax after being on the move for the first week of our trip.",
+        "date": "04-21-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/20.jpeg",
+        "title": "This is a road. I got my car through here.",
+        "description": "We decided to take a small excursion to the town of Siena. In trying to find a place to park, my GPS took me down this little alleyway. No joke, our little car squeezed through this passage with about 2 inches of clearance on either side. It was like playing Operation with an automobile.",
+        "date": "04-21-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/21.jpeg",
+        "title": "Venice",
+        "description": "The city of Venice is such an amazing place. The canals and back alleys are so unique. You can walk to the other side of the city in well under an hour. Since there are no cars or bikes, we had to get a lot of our steps in, but it was worth it.",
+        "date": "04-23-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/22.jpeg",
+        "title": "Daytime Gondola",
+        "description": "We took a tour of some Venetian landmarks, and ended with complimentary gondola ride. It was very nice.",
+        "date": "04-24-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/23.jpeg",
+        "title": "Gelato in Burano",
+        "description": "There are some small islands just outside of Venice that we also toured. This town, Burano, has so much rich culture.",
+        "date": "04-24-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/24.jpeg",
+        "title": "Romantic Gondola Ride at Night",
+        "description": "We decided to indulge in the classic romantic gondola ride through Venice at night. We sailed under the Rialto bridge and watched the gondolier take some impressive corners during high tide.",
+        "date": "04-24-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/26.jpeg",
+        "title": "The Dolomites",
+        "description": "After leaving Venice, we drove west to see the mountains. The Dolomites are so unique compared to the other places we had seen. It was also the most stressful driving I have ever done.",
+        "date": "04-25-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/27.jpeg",
+        "title": "Cortina d'Ampezzo",
+        "description": "We drove up to the city of Cortina d'Ampezzo, which will be home to the 2026 Winter Olympic Games. Unfortunately, we were there during the off-season, so there was not much of anything going on at the moment. We couldn't even ride the ski lift up the mountain just for the view.",
+        "date": "04-26-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/29.jpeg",
+        "title": "Church on a Hill",
+        "description": "We needed to do laundry in the Dolomites. So we drove 10 minutes up a winding road to a nearby town. Apparently the laundromat was the only building that was open, because there was nowhere to get change for the machines. Once we finally got our laundry loaded, we walked around this town and took a liking to this stunning view of the neighboring town. I love the look of this church on the side of the hill.",
+        "date": "04-26-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/30.jpeg",
+        "title": "More Mountain Town",
+        "description": "People who live in this town live a life very different from mine. There is something elegant about imagining a simple life in such a beautiful remote place.",
+        "date": "04-26-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/31.jpeg",
+        "title": "St. Peter's Square - Vatican City",
+        "description": "Two days after the Pope's funeral, we went to St. Peter's Square in the Vatican. We tried to get there first thing in the morning to beat the rush of people.",
+        "date": "04-28-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/32.jpeg",
+        "title": "Inside St. Peter's Basilica",
+        "description": "This building has the most stunning architecture I have ever seen. The opulence of the high domed ceilings with ornate gold everywhere. My favorite part is actually the stained glass window in the back, where the dove of the Holy Spirit flies with rays of amber light behind.",
+        "date": "04-28-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/33.jpeg",
+        "title": "Outside St. Peter's Basilica",
+        "description": "The staff at the Vatican were beginning to tear down from the funeral service. aWe saw thousands of empty chairs all lined up. A very fascinating thing to behold on our anniversary trip to Italy. We did not expect the Pope to pass away while we were there.",
+        "date": "04-28-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/34.jpeg",
+        "title": "The Pantheon",
+        "description": "We finished off our trip with a return to Rome, and here we stood in front of the most well preserved ancient building in Rome. If only they would fix that hole in the ceiling.",
+        "date": "04-29-2025"
+      },
+      {
+        "image": "/img/gallery/anniversary/35.jpeg",
+        "title": "Last Meal in Italy",
+        "description": "We finished our trip back where it all began, Pizza di Trevi. We simply couldn't pass up an opportunity to eat here again.",
+        "date": "04-29-2025"
+      }
+    ]
+  },
+  {
+    "albumTitle": "Extras",
+    "photos": [
+      {
+        "image": "/img/gallery/extras/01.jpeg",
+        "title": "Ride of Steel - Darien Lake",
+        "description": "Growing up, my family went to the amusement park, Darien Lake, many times. The best roller coaster is the Ride of Steel. This is one of the best pictures of me and my siblings.",
+        "date": "07-27-2012"
+      },
+      {
+        "image": "/img/gallery/extras/02.jpeg",
+        "title": "Missions Trip in Japan",
+        "description": "The summer before my senior year of high school, I had the opportunity to go with my youth group on a missions trip to Japan. It was an incredible experience, and we met so many amazing people. The name of the boy in this picture is Itoshi.",
+        "date": "08-05-2014"
+      },
+      {
+        "image": "/img/gallery/extras/03.jpeg",
+        "title": "Eagle",
+        "description": "One day, after I arrived home from school, I saw a bald eagle in our front yard, eating a possum that was hit on the road. I grabbed my dad's camera and started shooting pictures of it. It took flight, and I got this legendary photo of the eagle. I still use this image for my wallpaper.",
+        "date": "03-03-2017"
+      },
+      {
+        "image": "/img/gallery/extras/04.jpeg",
+        "title": "Brother's Wedding in Puerto Rico",
+        "description": "One of my brothers got married in Puerto Rico. This is my family.",
+        "date": "07-24-2021"
+      },
+      {
+        "image": "/img/gallery/extras/05.jpeg",
+        "title": "Proposal",
+        "description": "On Thanksgiving Day, 2023, I asked Leah to be my wife. She said yes, and she is what I am most thankful for.",
+        "date": "11-23-2023"
+      },
+      {
+        "image": "/img/gallery/extras/06.jpeg",
+        "title": "Master Bathroom, Before",
+        "description": "When I bought my house, it was evident that it needed some work. Something about the 1980s made people upholster carpet around jacuzzi tubs in their bathrooms.",
+        "date": "07-16-2023"
+      },
+      {
+        "image": "/img/gallery/extras/07.jpeg",
+        "title": "Master Bathroom, After",
+        "description": "My wife and I spent a lot of money, time, and effort remodeling our master bathroom. I am very proud of what we accomplished here, and we hope it drastically increased the value of the house.",
+        "date": "09-02-2025"
+      },
+      {
+        "image": "/img/gallery/extras/08.jpeg",
+        "title": "Lapse in Judgment",
+        "description": "This past summer, I participated in my church's Vacation Bible School, which was western themed. I convinced my wife to let me shave my beard down to a ridiculous moustache. For the kids.",
+        "date": "07-22-2025"
+      },
+      {
+        "image": "/img/gallery/extras/09.jpeg",
+        "title": "Sister's Wedding",
+        "description": "This past May, my sister was the last of us to get married. The wedding party was only siblings and spouses. So the groomsmen were all brothers of the bride and groom, and the bridesmaids were all of our wives.",
+        "date": "05-31-2025"
+      },
+      {
+        "image": "/img/gallery/extras/10.jpeg",
+        "title": "Evangeline Joy Van Gorden",
+        "description": "This is the day we got our first prenatal ultrasound. This was before we found out we were having a girl. In March of 2026, we expect to welcome Evangeline Joy Van Gorden into our family.",
+        "date": "08-25-2025"
+      }
+    ]
+  }
+]
