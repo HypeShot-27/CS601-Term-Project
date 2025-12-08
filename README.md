@@ -8,7 +8,7 @@ As a software engineer, I feel like I am constantly learning new tools in the in
 
 ## How to Run
 Go to the following URL to examine my submission:
-https://69374d0511b1c0600fd1973a--classy-wisp-b63ede.netlify.app
+https://classy-wisp-b63ede.netlify.app/
 
 ### Home Page
 The home page displays the README for this project (which you are reading right now) and includes all the basics for my project template, including logo, header, and footer.
